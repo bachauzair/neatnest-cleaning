@@ -1,0 +1,49 @@
+[
+  {
+    "id": "demo-2",
+    "reference": "NN-DEMO02",
+    "source": "quote-form",
+    "status": "contacted",
+    "data": {
+      "service": "deep-cleaning",
+      "propertyType": "house",
+      "floorArea": 2500,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "frequency": "one-time",
+      "extras": {
+        "insideFridge": true,
+        "insideOven": true,
+        "interiorWindows": true,
+        "balconyCleaning": true
+      },
+      "serviceArea": "DHA (Defence Housing Authority)",
+      "preferredDate": "2026-10-15",
+      "preferredTime": "afternoon",
+      "notes": "",
+      "fullName": "Sample Client",
+      "email": "sample@example.com",
+      "phone": "+92 321 9876543",
+      "contactMethod": "phone",
+      "consent": true
+    },
+    "createdAt": "2026-09-28T14:30:00.000Z",
+    "updatedAt": "2026-09-29T09:00:00.000Z"
+  },
+  {
+    "id": "demo-3",
+    "reference": "NN-DEMO03",
+    "source": "contact-form",
+    "status": "quoted",
+    "data": {
+      "fullName": "Test Enquirer",
+      "email": "test@example.com",
+      "phone": "+92 333 5551234",
+      "subject": "Office cleaning query",
+      "message": "We have a shared office space in Johar Town, around 2,000 sq ft. Could you provide a quote for weekly cleaning?",
+      "consent": true
+    },
+    "createdAt": "2026-09-25T08:15:00.000Z",
+    "updatedAt": "2026-09-27T11:00:00.000Z"
+  }
+]
